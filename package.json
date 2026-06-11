@@ -9,18 +9,35 @@
     "lint": "eslint"
   },
   "dependencies": {
+    "@emotion/react": "^11.14.0",
+    "@emotion/styled": "^11.14.1",
+    "@mui/icons-material": "^9.1.1",
+    "@mui/material": "^9.1.1",
+    "@mui/material-nextjs": "^9.1.1",
+    "@mui/x-date-pickers": "^9.4.0",
+    "date-fns": "^4.4.0",
+    "dayjs": "^1.11.21",
+    "firebase": "^12.14.0",
     "next": "16.2.9",
     "react": "19.2.4",
+    "react-big-calendar": "^1.20.0",
     "react-dom": "19.2.4"
   },
   "devDependencies": {
     "@tailwindcss/postcss": "^4",
     "@types/node": "^20",
     "@types/react": "^19",
+    "@types/react-big-calendar": "^1.16.3",
     "@types/react-dom": "^19",
     "eslint": "^9",
     "eslint-config-next": "16.2.9",
     "tailwindcss": "^4",
     "typescript": "^5"
+  },
+  "allowScripts": {
+    "sharp@0.34.5": true,
+    "unrs-resolver@1.12.2": true,
+    "@firebase/util@1.15.1": true,
+    "protobufjs@7.6.3": true
   }
 }
